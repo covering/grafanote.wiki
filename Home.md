@@ -1,7 +1,7 @@
 This is a very simple introduction.
 
 Step 1:
-`docker-compose up -d`
+```docker-compose up -d```
 
 Step 2:
 open [http://127.0.0.1/grafana](http://127.0.0.1/grafana)
