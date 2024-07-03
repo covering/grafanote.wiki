@@ -14,7 +14,7 @@ create a dashboard
 Step 4:
 create a panel of type "Text", select mode "HTML", input the below and save:
 
-`
+```
 <link rel="stylesheet" type="text/css" href="../my01/amis/sdk/sdk.css" />
 <link rel="stylesheet" type="text/css" href="../my01/amis/sdk/helper.css" />
 <link rel="stylesheet" type="text/css" href="../my01/amis/sdk/iconfont.css" />
@@ -62,7 +62,7 @@ create a panel of type "Text", select mode "HTML", input the below and save:
     let amisScoped = amis.embed('#root2', amisJSON);
   })();
 </script>
-`
+```
 
 Step 5:
 refresh the dashboard and it should have a panel with a simple form.
